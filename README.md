@@ -5,7 +5,7 @@
 ### Data & AI Platform Engineer · Databricks Certified · PySpark · Kafka · Delta Lake · Python · Building Real-Time Streaming & AI-Ready Data Systems
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sasidhar-mopuru-417a03233" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.linkedin.com/in/sasidhar-mopuru" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://sasireddy001.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">
@@ -130,7 +130,7 @@ Explore the latest designs: [Cloud Platform](https://github.com/Sasireddy001/Clo
 
 ## Certifications
 
-- **DP-700: Implementing Data Engineering Solutions using Microsoft Fabric** — Microsoft (Dec 2025) [Verify](https://learn.microsoft.com/api/credentials/share/en-us/MopuruSasidhar-4473/13AA53E82F21D70C?sharingId=57F4CD5FCA3B941E)
+- **DP-700: Implementing Data Engineering Solutions using Microsoft Fabric** — Microsoft (Dec 2025) [Verify](https://www.credly.com/go/9ypr0U0MhqKq04xiDAqNxg)
 - **Databricks Certified Data Engineer Associate** — Databricks (Dec 2024) [Verify on Credly](https://www.credly.com/users/sasidhar-mopuru)
 - **Databricks PySpark Streaming Training** — Accenture (Dec 2023 - Feb 2024)
 - **Google Data Analytics Professional Certificate** — Coursera (2023)
@@ -205,7 +205,7 @@ Explore the latest designs: [Cloud Platform](https://github.com/Sasireddy001/Clo
 ## Contact
 
 - **Email:** [sasidharmopuru@gmail.com](mailto:sasidharmopuru@gmail.com)
-- **LinkedIn:** [linkedin.com/in/sasidhar-mopuru-417a03233](https://www.linkedin.com/in/sasidhar-mopuru-417a03233)
+- **LinkedIn:** [linkedin.com/in/sasidhar-mopuru](https://www.linkedin.com/in/sasidhar-mopuru)
 - **Portfolio:** [sasireddy001.github.io/Portfolio](https://sasireddy001.github.io/Portfolio/)
 - **Resume:** [View HTML Resume](https://sasireddy001.github.io/Portfolio/SASIDHAR_RESUME_ATS_V2.html)
 
