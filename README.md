@@ -31,7 +31,7 @@
 
 I build high-throughput streaming data platforms and lakehouse architectures that transform high-velocity event streams into AI-ready enterprise datasets.
 
-Currently at Accenture, I design, implement, and optimize data products using PySpark, Apache Kafka, and Delta Lake on Azure Databricks.
+Currently at Accenture as a **Data Engineer, Management & Governance Analyst** (promoted from Associate), I design, implement, and optimize data products using PySpark, Apache Kafka, and Delta Lake on Azure Databricks with 2+ years of experience.
 
 Core Engineering Focus:
 
@@ -165,8 +165,10 @@ Explore the latest designs: [Cloud Platform](https://github.com/Sasireddy001/Clo
 
 ## Experience Snapshot
 
-**Data Engineer, Management & Governance Analyst — Accenture** · Feb 2024 – Present · Associate → Analyst (Feb 2026, effective March 2026) · Bengaluru, India
+**Data Engineer, Management & Governance Analyst — Accenture** · Mar 2026 – Present · 10 months · Bengaluru, India · **Promotion**
 
+- Leading data engineering initiatives with enhanced responsibilities in management and governance
+- Overseeing data product lifecycle, governance frameworks, and team coordination
 - Engineered & deployed 90+ enterprise PySpark ETL pipelines across 4 supply-chain sub-domains, standardizing real-time and batch ingestion into a unified Delta Lakehouse
 - Led 12 change requests (CRs) across 14 CDPs and completed tag validations for 40+ SDPs in a single day by comparing design documents, Kafka messages, and data across SDP STG → ACTIVE → HIST and SDP Active → CDP STG → ACTIVE → HIST flows
 - Worked in a 7-member E2E supply-chain data engineering team (1 lead, 1 tester, 5 DEs) covering site, supplier, item, and product sub-domains; primarily owned site and supplier pipelines while supporting item/product live monitoring
@@ -176,6 +178,18 @@ Explore the latest designs: [Cloud Platform](https://github.com/Sasireddy001/Clo
 - Achieved 99.5%+ platform reliability by implementing fault-tolerant PySpark Structured Streaming jobs with automated schema enforcement and dynamic retries
 - Improved processing latency by 30% across Kafka-to-Delta streaming pipelines through custom memory tuning, caching strategies, and partition optimization
 - Established comprehensive data quality test suites using Pytest with 95%+ code coverage, eliminating critical schema-drift regressions in production
+
+**Data Engineer, Management & Governance Associate — Accenture** · Feb 2024 – Feb 2026 · 2 yrs 1 month · Bengaluru, India
+
+- Developed and maintained numerous production ETL jobs across multiple business domains through Python, JSON configuration, and DDL
+- Led change requests across data products and completed validations by comparing design documents, source messages, and data across multiple environments
+- Worked in cross-functional data engineering teams covering multiple business domains; owned data pipeline domains while supporting live monitoring
+- Developed configuration-driven pipeline definitions and reusable Python utilities, improving deployment efficiency
+- Maintained high pipeline availability through modular PySpark pipelines with error handling, retry logic, schema validation, and data quality checks
+- Achieved comprehensive test coverage across pytest suites with mocked components and integration patterns
+- Optimized data processing performance via partitioning, caching, and query tuning
+- Owned end-to-end data quality and platform validation for sprint releases across source-to-target data layers
+- Used Jira dashboards to track sprint tasks, incidents, and maintenance activities for data products
 
 ---
 
