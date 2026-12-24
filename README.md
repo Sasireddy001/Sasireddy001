@@ -40,7 +40,7 @@ Core Engineering Focus:
 - Quality & Observability: Pytest (95%+ test coverage), automated validation frameworks, CI/CD (GitLab/GitHub Actions), Docker
 - Open-Source & AI: Active open-source contributor | RAG architectures & vector store integrations (ChromaDB, LLM pipelines)
 
-Certifications: Claude Certified Developer - Professional | Databricks Certified Data Engineer Associate | Microsoft Fabric Data Engineer Associate (DP-700)
+Certifications: Claude Certified Developer - Professional | Databricks Certified Data Engineer Associate (Expired) | Microsoft Fabric Data Engineer Associate (DP-700, Expired)
 
 ---
 
@@ -131,8 +131,8 @@ Explore the latest designs: [Cloud Platform](https://github.com/Sasireddy001/Clo
 ## Certifications
 
 - **Claude Certified Developer - Professional** — Anthropic (Dec 2026, Expires Dec 2027) [Verify](https://www.credly.com/badges/fbc9f00e-550b-4d49-acdb-6ea6054bae4f/linked_in_profile)
-- **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** — Microsoft (Dec 2025, Credential ID: 13AA53E82F21D70C) [Verify](https://www.credly.com/go/9ypr0U0MhqKq04xiDAqNxg)
-- **Databricks Certified Data Engineer Associate** — Databricks (Dec 2024, Expires Dec 2026, Credential ID: 126492375) [Verify on Credly](https://www.credly.com/users/sasidhar-mopuru)
+- **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** — Microsoft (Dec 2025, Expired Nov 2026, Credential ID: 13AA53E82F21D70C) [Verify](https://www.credly.com/go/9ypr0U0MhqKq04xiDAqNxg)
+- **Databricks Certified Data Engineer Associate** — Databricks (Dec 2024, Expired Dec 2026, Credential ID: 126492375) [Verify on Credly](https://www.credly.com/users/sasidhar-mopuru)
 - **Databricks PySpark Streaming Training** — Accenture (Dec 2023 - Feb 2024)
 - **Google Data Analytics Professional Certificate** — Coursera (Mar 2023, Credential ID: DAZFH4EUB7LG)
 - **NPTEL Management Information System (MIS)** — IIT Kharagpur (Oct 2023, Credential ID: NPTEL22MG100S5435012910114355)
